@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckSumCalc", "CheckSumCalc\CheckSumCalc.csproj", "{15FFAE52-A302-4411-9E5D-D6922977A69D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckSumCalc.Tests", "CheckSumCalc.Tests\CheckSumCalc.Tests.csproj", "{FF608A53-E8EC-4663-927C-5A3FFF04C948}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15FFAE52-A302-4411-9E5D-D6922977A69D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15FFAE52-A302-4411-9E5D-D6922977A69D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15FFAE52-A302-4411-9E5D-D6922977A69D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15FFAE52-A302-4411-9E5D-D6922977A69D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF608A53-E8EC-4663-927C-5A3FFF04C948}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF608A53-E8EC-4663-927C-5A3FFF04C948}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF608A53-E8EC-4663-927C-5A3FFF04C948}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF608A53-E8EC-4663-927C-5A3FFF04C948}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
