@@ -44,7 +44,7 @@ var elapsedParallel = sw.Elapsed;
 
 void PrintResult(byte[] hash, TimeSpan time)
 {
-    Console.WriteLine($"Result: {string.Join('-', hash.Select(x => x.ToString("2X")))}");
+    Console.WriteLine($"Result: {string.Join('-', hash.Select(x => x.ToString("X2")))}");
     Console.WriteLine($"Elapsed: {time.TotalMilliseconds} ms");
 }
 
