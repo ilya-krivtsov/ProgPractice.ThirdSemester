@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reflector", "Reflector\Reflector.csproj", "{258B0664-3660-4C80-B70A-0F649995EB07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reflector.Tests", "Reflector.Tests\Reflector.Tests.csproj", "{E16F3A20-9801-4E69-9CB5-CBD9A45D71BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{258B0664-3660-4C80-B70A-0F649995EB07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{258B0664-3660-4C80-B70A-0F649995EB07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{258B0664-3660-4C80-B70A-0F649995EB07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{258B0664-3660-4C80-B70A-0F649995EB07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E16F3A20-9801-4E69-9CB5-CBD9A45D71BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E16F3A20-9801-4E69-9CB5-CBD9A45D71BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E16F3A20-9801-4E69-9CB5-CBD9A45D71BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E16F3A20-9801-4E69-9CB5-CBD9A45D71BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
