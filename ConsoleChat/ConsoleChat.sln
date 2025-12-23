@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleChat", "ConsoleChat\ConsoleChat.csproj", "{9119DC37-1D97-43BD-AA24-8893EA61B7A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleChat.Tests", "ConsoleChat.Tests\ConsoleChat.Tests.csproj", "{2EA109F3-1E39-4DD6-B1A9-E38282C0F233}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleChat.Cli", "ConsoleChat.Cli\ConsoleChat.Cli.csproj", "{4944E703-DC25-4591-9CFD-6C23372F4EBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9119DC37-1D97-43BD-AA24-8893EA61B7A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9119DC37-1D97-43BD-AA24-8893EA61B7A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9119DC37-1D97-43BD-AA24-8893EA61B7A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9119DC37-1D97-43BD-AA24-8893EA61B7A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EA109F3-1E39-4DD6-B1A9-E38282C0F233}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EA109F3-1E39-4DD6-B1A9-E38282C0F233}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EA109F3-1E39-4DD6-B1A9-E38282C0F233}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EA109F3-1E39-4DD6-B1A9-E38282C0F233}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4944E703-DC25-4591-9CFD-6C23372F4EBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4944E703-DC25-4591-9CFD-6C23372F4EBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4944E703-DC25-4591-9CFD-6C23372F4EBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4944E703-DC25-4591-9CFD-6C23372F4EBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
